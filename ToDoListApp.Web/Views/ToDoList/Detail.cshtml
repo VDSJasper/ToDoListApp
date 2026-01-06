@@ -1,0 +1,40 @@
+﻿@model ToDoListApp.Web.Models.ToDoListDetailViewModel
+
+<div class="container">
+    <h1 class="display-4 text-center mb-3">@Model.List.Title - Detail</h1>
+
+    @foreach (var toDoItem in Model.List.Items) 
+    {
+        @await Html.PartialAsync("_ToDoItemCard", toDoItem)
+    }
+
+    <div class="row mb-3">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-body">
+                    <form method="post" asp-controller="ToDoList" asp-action="Detail">            
+                        <input asp-for="@Model.ListId" hidden="hidden" />
+                        <div class="row mb-3">
+                            
+                            <label asp-for="NewItemDescription" class="col-sm-3 col-form-label">New item description</label>
+                            <div class="col-sm-6">
+                                <input asp-for="NewItemDescription" class="form-control">
+                                <span asp-validation-for="NewItemDescription" class="text-danger"></span>
+                            </div>
+                            <div class="col-sm-3">
+                                <button class="btn btn-primary mb-2">Add item</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mb-3">
+        <div class="col-12">
+            <a class="btn btn-outline-secondary" asp-action="Search" >Back to search</a>
+        </div>
+    </div>
+
+</div>

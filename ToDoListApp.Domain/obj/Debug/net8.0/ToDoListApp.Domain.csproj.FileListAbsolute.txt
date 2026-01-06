@@ -1,0 +1,11 @@
+C:\repos\ToDoListApp\ToDoListApp.Domain\bin\Debug\net8.0\ToDoListApp.Domain.deps.json
+C:\repos\ToDoListApp\ToDoListApp.Domain\bin\Debug\net8.0\ToDoListApp.Domain.dll
+C:\repos\ToDoListApp\ToDoListApp.Domain\bin\Debug\net8.0\ToDoListApp.Domain.pdb
+C:\repos\ToDoListApp\ToDoListApp.Domain\obj\Debug\net8.0\ToDoListApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\repos\ToDoListApp\ToDoListApp.Domain\obj\Debug\net8.0\ToDoListApp.Domain.AssemblyInfoInputs.cache
+C:\repos\ToDoListApp\ToDoListApp.Domain\obj\Debug\net8.0\ToDoListApp.Domain.AssemblyInfo.cs
+C:\repos\ToDoListApp\ToDoListApp.Domain\obj\Debug\net8.0\ToDoListApp.Domain.csproj.CoreCompileInputs.cache
+C:\repos\ToDoListApp\ToDoListApp.Domain\obj\Debug\net8.0\ToDoListApp.Domain.dll
+C:\repos\ToDoListApp\ToDoListApp.Domain\obj\Debug\net8.0\refint\ToDoListApp.Domain.dll
+C:\repos\ToDoListApp\ToDoListApp.Domain\obj\Debug\net8.0\ToDoListApp.Domain.pdb
+C:\repos\ToDoListApp\ToDoListApp.Domain\obj\Debug\net8.0\ref\ToDoListApp.Domain.dll

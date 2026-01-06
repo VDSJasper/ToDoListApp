@@ -1,0 +1,58 @@
+﻿@model ToDoListSearchViewModel
+@{
+    ViewData["Title"] = "Search - TODO";
+}
+<div class="container">
+    <h1 class="display-4 text-center mb-3">Search</h1>
+
+    <div class="row mb-3">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <form method="post" asp-controller="ToDoList" asp-action="Search">
+                        <div class="row mb-3">
+                            <label asp-for="TitleFilter" class="col-sm-2 col-form-label">Title</label>
+                            <div class="col-sm-8">
+                                <input asp-for="TitleFilter" class="form-control">
+                            </div>
+                            <div class="col-sm-2">
+                                <button class="btn btn-primary mb-2">Search</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    @if (Model.ToDoLists.Any())
+    {
+    <div class="row mb-3">
+        <div class="col-12">
+            <h4>Results</h4>
+
+            @foreach (var toDoList in Model.ToDoLists)
+            {
+            <div class="card my-1">
+                <div class="card-body">
+                    <h5 class="card-title">@toDoList.Title</h5>
+                    <a class="btn btn-outline-primary" asp-controller="ToDoList" asp-action="Detail" asp-route-id="@toDoList.Id">Show details</a>
+                </div>
+            </div>    
+            }
+        </div>
+    </div>        
+    }
+    else 
+    {
+        <div class="card border-warning mb-3">
+            <div class="card-header">No TODO lists found</div>
+            <div class="card-body">
+                <p class="card-text">Fill in a search term (or nothing) and click on the button to show the matching TODO lists</p>
+            </div>
+        </div>
+    }
+
+
+</div>
